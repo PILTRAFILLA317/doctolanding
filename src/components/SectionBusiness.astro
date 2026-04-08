@@ -1,0 +1,447 @@
+---
+import { Layers, Star, Check, X, ArrowRight, MapPin, Clock, Plus } from 'lucide-astro';
+---
+
+<section id="modelo" class="section-business">
+  <div class="section-inner">
+
+    <div class="section-label" data-animate>
+      <span class="label-num">03</span>
+      <span class="label-text">Modelo de Negocio</span>
+    </div>
+
+    <div class="section-head" data-animate style="--delay:80ms">
+      <h2 class="section-title">
+        Modelo <span class="highlight">Freemium</span>
+      </h2>
+      <p class="section-sub">
+        Un modelo diseñado para facilitar la adquisición de usuarios, validar el producto con fricción mínima y escalar comercialmente de forma sostenible.
+      </p>
+    </div>
+
+    <div class="tiers-wrap" data-animate style="--delay:160ms">
+
+      <!-- Free -->
+      <div class="tier-card tier-card--free">
+        <div class="tier-header">
+          <div class="tier-icon tier-icon--slate">
+            <Layers size={20} />
+          </div>
+          <div>
+            <span class="tier-badge tier-badge--free">Gratuito</span>
+            <h3 class="tier-name">Acceso libre</h3>
+          </div>
+        </div>
+        <p class="tier-desc">
+          Barrera de entrada mínima. El usuario prueba el producto sin compromiso, genera hábito y descubre el valor antes de convertir.
+        </p>
+        <ul class="tier-features">
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Banco de preguntas limitado
+          </li>
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Sesiones diarias con límite
+          </li>
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Rachas y progresión básica
+          </li>
+          <li class="tier-feature tier-feature--no">
+            <X size={14} color="#94A3B8" />
+            Sin acceso a estadísticas avanzadas
+          </li>
+          <li class="tier-feature tier-feature--no">
+            <X size={14} color="#94A3B8" />
+            Categorías completas no disponibles
+          </li>
+        </ul>
+      </div>
+
+      <!-- Arrow -->
+      <div class="tier-arrow" aria-hidden="true">
+        <ArrowRight size={32} color="var(--color-primary)" />
+        <span class="tier-arrow-label">Convierte</span>
+      </div>
+
+      <!-- Premium -->
+      <div class="tier-card tier-card--premium">
+        <div class="tier-header">
+          <div class="tier-icon tier-icon--blue">
+            <Star size={20} color="white" />
+          </div>
+          <div>
+            <span class="tier-badge tier-badge--premium">Premium</span>
+            <h3 class="tier-name">Acceso completo</h3>
+          </div>
+        </div>
+        <p class="tier-desc">
+          Ingresos recurrentes por suscripción. El usuario que ya confía en el producto paga por acceso completo sin limitaciones relevantes.
+        </p>
+        <ul class="tier-features">
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Banco de preguntas completo
+          </li>
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Todas las categorías y especialidades
+          </li>
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Estadísticas de rendimiento avanzadas
+          </li>
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Repaso inteligente por áreas débiles
+          </li>
+          <li class="tier-feature tier-feature--ok">
+            <Check size={14} color="var(--color-success)" />
+            Funcionalidades sociales completas
+          </li>
+        </ul>
+        <div class="tier-revenue-note">
+          Suscripción recurrente — ingresos predecibles y escalables
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Funnel -->
+    <div class="funnel-strip" data-animate style="--delay:220ms">
+      <div class="funnel-step">
+        <div class="funnel-icon">
+          <MapPin size={18} />
+        </div>
+        <span>Barrera de entrada baja</span>
+      </div>
+      <div class="funnel-arrow" aria-hidden="true">
+        <ArrowRight size={16} color="var(--color-border)" />
+      </div>
+      <div class="funnel-step">
+        <div class="funnel-icon">
+          <Clock size={18} />
+        </div>
+        <span>Generación de hábito</span>
+      </div>
+      <div class="funnel-arrow" aria-hidden="true">
+        <ArrowRight size={16} color="var(--color-border)" />
+      </div>
+      <div class="funnel-step">
+        <div class="funnel-icon">
+          <Star size={18} />
+        </div>
+        <span>Conversión a premium</span>
+      </div>
+      <div class="funnel-arrow" aria-hidden="true">
+        <ArrowRight size={16} color="var(--color-border)" />
+      </div>
+      <div class="funnel-step funnel-step--highlight">
+        <div class="funnel-icon">
+          <Plus size={18} color="white" />
+        </div>
+        <span>Ingresos recurrentes</span>
+      </div>
+    </div>
+
+    <div class="key-message" data-animate style="--delay:280ms">
+      <div class="km-icon" aria-hidden="true">
+        <Star size={20} fill="var(--color-primary)" color="var(--color-primary)" />
+      </div>
+      <p class="km-text">
+        Un modelo pensado para facilitar la adquisición de usuarios, <strong>validar el producto con fricción mínima</strong> y escalar comercialmente de forma sostenible a través de ingresos por suscripción.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .section-business {
+    background: var(--color-bg);
+    padding: 96px 24px;
+  }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+  }
+
+  .label-num {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    letter-spacing: 1px;
+  }
+
+  .label-text {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .section-head {
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 0;
+  }
+
+  .highlight { color: var(--color-primary); }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .tiers-wrap {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .tier-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .tier-card--premium {
+    border-color: rgba(30, 91, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(30, 91, 255, 0.12);
+  }
+
+  .tier-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .tier-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .tier-icon--slate { background: #F1F5F9; color: #64748B; }
+  .tier-icon--blue  { background: var(--color-primary); }
+
+  .tier-badge {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 2px 10px;
+    border-radius: var(--radius-pill);
+    margin-bottom: 4px;
+  }
+
+  .tier-badge--free    { background: #F1F5F9; color: #64748B; }
+  .tier-badge--premium { background: var(--color-primary-light); color: var(--color-primary); }
+
+  .tier-name {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0;
+    line-height: 1.2;
+  }
+
+  .tier-desc {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .tier-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-top: 1px solid var(--color-border);
+    padding-top: 16px;
+  }
+
+  .tier-feature {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .tier-feature svg { flex-shrink: 0; }
+  .tier-feature--ok  { color: var(--color-text-primary); }
+  .tier-feature--no  { color: #94A3B8; }
+
+  .tier-revenue-note {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .tier-arrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 0 8px;
+  }
+
+  .tier-arrow-label {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .funnel-strip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 20px 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .funnel-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+  }
+
+  .funnel-step--highlight {
+    color: var(--color-primary);
+    font-weight: 600;
+  }
+
+  .funnel-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .funnel-step--highlight .funnel-icon {
+    background: var(--color-primary);
+  }
+
+  .key-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px 28px;
+  }
+
+  .km-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--color-primary-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .km-text {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .km-text strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  @media (max-width: 800px) {
+    .tiers-wrap {
+      grid-template-columns: 1fr;
+    }
+    .tier-arrow {
+      flex-direction: row;
+      justify-content: center;
+      padding: 0;
+    }
+    .tier-arrow svg { transform: rotate(90deg); }
+  }
+
+  @media (max-width: 640px) {
+    .section-business { padding: 72px 20px; }
+    .funnel-strip { padding: 20px; }
+  }
+</style>

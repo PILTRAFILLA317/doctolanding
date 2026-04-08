@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: false;
+};
+
+@theme {
+  /* Colors */
+  --color-primary: #1E5BFF;
+  --color-primary-light: #EAF1FF;
+  --color-primary-dark: #1444CC;
+  --color-text-primary: #0B1220;
+  --color-text-secondary: #64748B;
+  --color-border: #E2E8F0;
+  --color-success: #16A34A;
+  --color-success-light: #DCFCE7;
+  --color-error: #DC2626;
+  --color-error-light: #FEE2E2;
+  --color-warning: #D97706;
+  --color-warning-light: #FEF3C7;
+  --color-surface: #FFFFFF;
+  --color-bg: #F8FAFF;
+  --color-dark: #0B1220;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Radii */
+  --radius-card: 20px;
+  --radius-btn: 14px;
+  --radius-pill: 9999px;
+
+  /* Spacing */
+  --section-py: 112px;
+  --section-py-sm: 72px;
+}
+
+:root {
+  scroll-behavior: smooth;
+  interpolate-size: allow-keywords;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* DaisyUI mockup-phone: use primary color for the frame border */
+.mockup-phone {
+  border-color: var(--color-primary);
+}
+.mockup-phone-camera {
+  background-color: var(--color-primary);
+}
+
+/* Section separators */
+main > section + section {
+  border-top: 1px solid var(--color-border);
+}
+
+/* Animation base */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+  transition-delay: var(--delay, 0ms);
+}
+
+[data-animate].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

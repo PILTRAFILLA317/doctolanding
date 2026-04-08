@@ -1,0 +1,321 @@
+---
+import { Clock, Sparkles, CircleCheck, Star } from 'lucide-astro';
+---
+
+<section id="innovacion" class="section-innovation">
+  <div class="section-inner">
+
+    <div class="section-label" data-animate>
+      <span class="label-num">02</span>
+      <span class="label-text">Grado de Innovación</span>
+    </div>
+
+    <div class="section-head" data-animate style="--delay:80ms">
+      <h2 class="section-title">
+        Una forma diferente de preparar el <span class="highlight">MIR</span>
+      </h2>
+      <p class="section-sub">
+        Doctolingo no es una plataforma de test más. Aplica principios de diseño propios del desarrollo de productos digitales de consumo al ámbito de la formación médica.
+      </p>
+    </div>
+
+    <div class="pillars-grid" data-animate style="--delay:160ms">
+
+      <!-- Origen -->
+      <div class="pillar-card">
+        <div class="pillar-icon pillar-icon--blue">
+          <Clock size={22} />
+        </div>
+        <h3 class="pillar-title">Origen</h3>
+        <p class="pillar-text">
+          La preparación MIR se ha centrado históricamente en fases intensivas y formatos tradicionales, con poca penetración en el día a día del estudiante desde etapas tempranas.
+        </p>
+        <p class="pillar-text">
+          La oportunidad está en ofrecer una herramienta que permita una preparación más <strong>progresiva, constante e integrada</strong> en la rutina del estudiante.
+        </p>
+      </div>
+
+      <!-- La propuesta -->
+      <div class="pillar-card pillar-card--featured">
+        <div class="pillar-icon pillar-icon--white">
+          <Sparkles size={22} />
+        </div>
+        <h3 class="pillar-title">La propuesta</h3>
+        <p class="pillar-text">
+          Una app móvil para estudiantes de Medicina que prepara contenidos tipo MIR mediante sesiones cortas, repaso adaptado al rendimiento, progresión con rachas y objetivos, y un componente motivacional sostenido.
+        </p>
+        <p class="pillar-text">
+          No sustituye a las academias. <strong>Las complementa</strong>, siendo accesible desde el primer año de carrera.
+        </p>
+        <div class="feature-chips">
+          <span class="chip">Banco de preguntas</span>
+          <span class="chip">Repaso por errores</span>
+          <span class="chip">Rachas y objetivos</span>
+          <span class="chip">Componente social</span>
+        </div>
+      </div>
+
+      <!-- Diferenciación -->
+      <div class="pillar-card">
+        <div class="pillar-icon pillar-icon--green">
+          <CircleCheck size={22} />
+        </div>
+        <h3 class="pillar-title">Diferenciación</h3>
+        <ul class="diff-list">
+          <li class="diff-item">
+            <span class="diff-dot"></span>
+            <span>Preparación progresiva desde etapas tempranas, no solo intensiva al final</span>
+          </li>
+          <li class="diff-item">
+            <span class="diff-dot"></span>
+            <span>Experiencia gamificada diseñada para generar hábito real, no decorativa</span>
+          </li>
+          <li class="diff-item">
+            <span class="diff-dot"></span>
+            <span>Lógica de engagement propia del desarrollo de productos digitales de consumo</span>
+          </li>
+          <li class="diff-item">
+            <span class="diff-dot"></span>
+            <span>Control editorial del contenido y accesibilidad mediante modelo freemium</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="key-message" data-animate style="--delay:240ms">
+      <div class="km-icon" aria-hidden="true">
+        <Star size={20} fill="var(--color-success)" color="var(--color-success)" />
+      </div>
+      <p class="km-text">
+        La innovación no está solo en el contenido, sino en <strong>cómo se estructura la experiencia de aprendizaje</strong> para mejorar constancia, adherencia y recurrencia de uso.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .section-innovation {
+    background: var(--color-surface);
+    padding: 96px 24px;
+  }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+  }
+
+  .label-num {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    letter-spacing: 1px;
+  }
+
+  .label-text {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .section-head {
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 0;
+  }
+
+  .highlight { color: var(--color-primary); }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .pillar-card {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .pillar-card--featured {
+    background: var(--color-primary);
+    border-color: transparent;
+    box-shadow: 0 12px 40px rgba(30, 91, 255, 0.3);
+  }
+
+  .pillar-card--featured .pillar-title,
+  .pillar-card--featured .pillar-text {
+    color: white;
+  }
+
+  .pillar-card--featured .pillar-text strong {
+    color: rgba(255,255,255,0.95);
+  }
+
+  .pillar-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pillar-icon--blue  { background: var(--color-primary-light); color: var(--color-primary); }
+  .pillar-icon--white { background: rgba(255,255,255,0.2); color: white; }
+  .pillar-icon--green { background: var(--color-success-light); color: var(--color-success); }
+
+  .pillar-title {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0;
+  }
+
+  .pillar-text {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .pillar-text strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  .feature-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 4px;
+  }
+
+  .chip {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.9);
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+  }
+
+  .diff-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .diff-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--color-text-secondary);
+  }
+
+  .diff-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--color-success);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  .key-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px 28px;
+  }
+
+  .km-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--color-success-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .km-text {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .km-text strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  @media (max-width: 900px) {
+    .pillars-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    .section-innovation { padding: 72px 20px; }
+    .pillar-card { padding: 24px; }
+  }
+</style>

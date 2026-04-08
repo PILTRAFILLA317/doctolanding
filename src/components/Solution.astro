@@ -1,0 +1,237 @@
+---
+import { ArrowRight } from 'lucide-astro';
+const rows = [
+  { duo: 'Lecciones de 5 min de idioma', docto: 'Sesiones de 15 min de preguntas MIR' },
+  { duo: 'Racha diaria de días', docto: 'Racha diaria de estudio' },
+  { duo: 'XP por lección completada', docto: 'XP por preguntas correctas' },
+  { duo: 'Repaso de palabras olvidadas', docto: 'Repaso inteligente de errores y marcadas' },
+  { duo: 'Nivel de idioma por unidades', docto: 'Módulos por especialidad (Cardio, Neuro…)' },
+  { duo: 'Feedback inmediato', docto: 'Feedback con mini-teoría + "por qué las otras no"' },
+  { duo: 'Logros y badges', docto: 'Logros y perfil de progreso' },
+];
+---
+
+<section id="solution" class="solution-section">
+  <div class="solution-inner">
+    <!-- Header -->
+    <div class="solution-header" data-animate>
+      <h2 class="solution-title">Si Duolingo puede enseñarte chino en el metro, Doctolingo puede prepararte el MIR en el autobús.</h2>
+    </div>
+
+    <!-- Comparison table -->
+    <div class="comparison-wrap" data-animate style="--delay: 100ms">
+      <!-- Column headers -->
+      <div class="comparison-headers">
+        <div class="col-header col-duo">
+          <div class="col-header-icon" aria-hidden="true">🦜</div>
+          <span>Duolingo</span>
+        </div>
+        <div class="col-header-arrow" aria-hidden="true">
+          <ArrowRight size={32} color="var(--color-primary)" stroke-width={2.5} />
+        </div>
+        <div class="col-header col-docto">
+          <div class="col-header-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="16" fill="#EAF1FF"/>
+              <text x="16" y="22" text-anchor="middle" fill="#1E5BFF" font-size="16" font-weight="800" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">D</text>
+            </svg>
+          </div>
+          <span>Doctolingo</span>
+        </div>
+      </div>
+
+      <!-- Rows -->
+      <div class="comparison-rows">
+        {rows.map((row, i) => (
+          <div class="comparison-row" data-animate style={`--delay: ${i * 60 + 200}ms`}>
+            <div class="comp-cell comp-cell-duo">
+              <span>{row.duo}</span>
+            </div>
+            <div class="comp-arrow" aria-hidden="true">
+              <ArrowRight size={16} color="var(--color-primary)" />
+            </div>
+            <div class="comp-cell comp-cell-docto">
+              <span>{row.docto}</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Closing paragraph -->
+    <p class="solution-close" data-animate style="--delay: 700ms">
+      No reinventamos la rueda. Tomamos lo que ya funciona para aprender japonés de cero y lo aplicamos a la medicina. La ciencia del aprendizaje espaciado y la gamificación funcionan igual en todos los dominios cognitivos.
+    </p>
+  </div>
+</section>
+
+<style>
+  .solution-section {
+    background: var(--color-bg);
+    padding: var(--section-py) 24px;
+  }
+
+  .solution-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  .solution-header {
+    text-align: center;
+  }
+
+  .solution-title {
+    font-family: var(--font-display);
+    font-size: clamp(24px, 3.5vw, 38px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin: 0;
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+    max-width: 780px;
+    margin-inline: auto;
+  }
+
+  /* Comparison */
+  .comparison-wrap {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  }
+
+  .comparison-headers {
+    display: grid;
+    grid-template-columns: 1fr 56px 1fr;
+    align-items: center;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .col-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 28px;
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .col-header-icon {
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+  }
+
+  .col-duo {
+    color: var(--color-text-secondary);
+  }
+
+  .col-docto {
+    color: var(--color-primary);
+  }
+
+  .col-header-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: arrowPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes arrowPulse {
+    0%, 100% { transform: translateX(0); opacity: 1; }
+    50% { transform: translateX(4px); opacity: 0.7; }
+  }
+
+  .comparison-rows {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .comparison-row {
+    display: grid;
+    grid-template-columns: 1fr 56px 1fr;
+    align-items: center;
+    border-bottom: 1px solid var(--color-border);
+    transition: background 0.2s ease;
+  }
+
+  .comparison-row:last-child {
+    border-bottom: none;
+  }
+
+  .comparison-row:hover {
+    background: rgba(30, 91, 255, 0.025);
+  }
+
+  .comp-cell {
+    padding: 16px 28px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .comp-cell-duo {
+    color: var(--color-text-secondary);
+    background: transparent;
+  }
+
+  .comp-cell-docto {
+    color: var(--color-primary);
+    background: rgba(30, 91, 255, 0.035);
+    font-weight: 500;
+  }
+
+  .comp-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+  }
+
+  /* Closing */
+  .solution-close {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--color-text-secondary);
+    text-align: center;
+    margin: 0;
+    max-width: 680px;
+    margin-inline: auto;
+  }
+
+  @media (max-width: 600px) {
+    .solution-section {
+      padding: var(--section-py-sm) 20px;
+    }
+
+    .comparison-headers {
+      grid-template-columns: 1fr 36px 1fr;
+    }
+
+    .col-header {
+      padding: 16px 16px;
+      font-size: 14px;
+      gap: 6px;
+    }
+
+    .comparison-row {
+      grid-template-columns: 1fr 36px 1fr;
+    }
+
+    .comp-cell {
+      padding: 14px 16px;
+      font-size: 13px;
+    }
+
+    .col-header-icon {
+      font-size: 18px;
+    }
+  }
+</style>

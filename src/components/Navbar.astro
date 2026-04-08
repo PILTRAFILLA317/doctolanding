@@ -1,0 +1,229 @@
+---
+---
+
+<nav id="navbar" aria-label="Navegación principal">
+  <div class="nav-inner">
+    <!-- Logo -->
+    <a href="/" class="logo" aria-label="Doctolingo — inicio">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
+        <circle cx="16" cy="16" r="16" fill="#EAF1FF"/>
+        <text x="16" y="22" text-anchor="middle" fill="#1E5BFF" font-size="16" font-weight="800" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">D</text>
+      </svg>
+      <span class="logo-text">Doctolingo</span>
+    </a>
+
+    <!-- Desktop links -->
+    <ul class="nav-links" role="list">
+      <li><a href="#problem" class="nav-link">El problema</a></li>
+      <li><a href="#solution" class="nav-link">La solución</a></li>
+      <li><a href="#features" class="nav-link">Funcionalidades</a></li>
+      <li><a href="#how-it-works" class="nav-link">Cómo funciona</a></li>
+      <li><a href="#pricing" class="nav-link">Precios</a></li>
+    </ul>
+
+    <!-- CTA -->
+    <a href="/beaz" class="nav-cta">Ver presentación Área 1</a>
+
+    <!-- Mobile hamburger -->
+    <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Menú de navegación" hidden>
+    <ul role="list">
+      <li><a href="#problem" class="mobile-link">El problema</a></li>
+      <li><a href="#solution" class="mobile-link">La solución</a></li>
+      <li><a href="#features" class="mobile-link">Funcionalidades</a></li>
+      <li><a href="#how-it-works" class="mobile-link">Cómo funciona</a></li>
+      <li><a href="#pricing" class="mobile-link">Precios</a></li>
+    </ul>
+    <a href="/beaz" class="nav-cta mobile-cta">Ver presentación Área 1</a>
+  </div>
+</nav>
+
+<script>
+  const hamburger = document.querySelector('.hamburger') as HTMLButtonElement;
+  const mobileMenu = document.getElementById('mobile-menu') as HTMLElement;
+  const mobileLinks = document.querySelectorAll('.mobile-link, .mobile-cta');
+
+  function toggleMenu(open: boolean) {
+    hamburger.setAttribute('aria-expanded', String(open));
+    hamburger.classList.toggle('open', open);
+    mobileMenu.hidden = !open;
+  }
+
+  hamburger?.addEventListener('click', () => {
+    const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
+    toggleMenu(!isOpen);
+  });
+
+  mobileLinks.forEach((link) => {
+    link.addEventListener('click', () => toggleMenu(false));
+  });
+</script>
+
+<style>
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: transparent;
+    transition: background 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
+    border-bottom: 1px solid transparent;
+  }
+
+  nav.scrolled {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom-color: var(--color-border);
+  }
+
+  .nav-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--color-text-primary);
+    letter-spacing: -0.3px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+  }
+
+  .nav-link {
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: color 0.2s ease, background 0.2s ease;
+  }
+
+  .nav-link:hover {
+    color: var(--color-text-primary);
+    background: var(--color-primary-light);
+  }
+
+  .nav-cta {
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--color-primary);
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: var(--radius-btn);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .nav-cta:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 20px rgba(30, 91, 255, 0.35);
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    margin-left: auto;
+    border-radius: 8px;
+  }
+
+  .hamburger span {
+    display: block;
+    height: 2px;
+    background: var(--color-text-primary);
+    border-radius: 2px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    transform-origin: center;
+  }
+
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu {
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: 16px 24px 24px;
+  }
+
+  .mobile-menu ul {
+    list-style: none;
+    margin: 0 0 16px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .mobile-link {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--color-border);
+    transition: color 0.2s ease;
+  }
+
+  .mobile-link:hover { color: var(--color-text-primary); }
+
+  .mobile-cta {
+    display: inline-block;
+    margin-top: 8px;
+  }
+
+  @media (max-width: 767px) {
+    .nav-links { display: none; }
+    .nav-cta:not(.mobile-cta) { display: none; }
+    .hamburger { display: flex; }
+  }
+
+  @media (min-width: 768px) {
+    .mobile-menu { display: none !important; }
+  }
+</style>

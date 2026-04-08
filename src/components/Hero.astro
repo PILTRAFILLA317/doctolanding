@@ -1,0 +1,264 @@
+---
+import { Download, ArrowRight, Star, MapPin, Flame, Zap } from 'lucide-astro';
+import heroImg from '../assets/Images/Hero.png';
+---
+
+<section id="hero" class="hero-section">
+  <!-- Dot pattern background -->
+  <div class="dot-bg" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <!-- Copy column -->
+    <div class="hero-copy" data-animate>
+      <!-- Badge -->
+      <div class="hero-badge">
+        <span class="badge-star" aria-hidden="true">✦</span>
+        Metodología Duolingo aplicada al MIR
+      </div>
+
+      <h1 class="hero-headline">
+        Aprueba el <span class="highlight">MIR</span>.<br />
+        Una pregunta a la vez.
+      </h1>
+
+      <p class="hero-sub">
+        El MIR es el examen más competitivo de España. Doctolingo no sustituye tu academia ni tus apuntes — los potencia. Sesiones diarias de 15 minutos, repaso inteligente por errores y gamificación que mantienen la constancia cuando la motivación falla.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#" class="btn-primary">
+          <Download size={20} color="white" />
+          Descarga gratis
+        </a>
+        <a href="#how-it-works" class="btn-secondary">
+          Ver cómo funciona
+          <ArrowRight size={16} />
+        </a>
+      </div>
+
+      <!-- Credibility indicators -->
+      <div class="hero-badges">
+        <span class="badge">
+          <Star size={14} fill="#F59E0B" color="#F59E0B" />
+          4.9 en App Store
+        </span>
+        <span class="badge-sep" aria-hidden="true">·</span>
+        <span class="badge">
+          <MapPin size={14} color="#EF4444" />
+          +<span data-counter data-target="5200">5.200</span> médicos
+        </span>
+        <span class="badge-sep" aria-hidden="true">·</span>
+        <span class="badge">
+          <Star size={14} fill="#F59E0B" color="#F59E0B" />
+          #1 App MIR 2025
+        </span>
+      </div>
+    </div>
+
+    <!-- Phone mockup column -->
+    <div class="hero-phone-wrap" data-animate style="--delay: 150ms">
+      <div class="phone-float" aria-label="Pantalla de ejemplo de la app Doctolingo" role="img">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img src={heroImg.src} alt="App Doctolingo — pantalla principal" class="hero-screenshot" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-section {
+    position: relative;
+    background: var(--color-bg);
+    padding: 0px 24px 96px;
+    overflow: hidden;
+  }
+
+  .dot-bg {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, #1E5BFF18 1px, transparent 1px);
+    background-size: 28px 28px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 7px 16px;
+    border-radius: var(--radius-pill);
+    width: fit-content;
+  }
+
+  .badge-star {
+    font-size: 12px;
+  }
+
+  .hero-headline {
+    font-family: var(--font-display);
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin: 0;
+  }
+
+  .highlight {
+    color: var(--color-primary);
+  }
+
+  .hero-sub {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    max-width: 520px;
+    margin: 0;
+  }
+
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--color-primary);
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: var(--radius-btn);
+    box-shadow: 0 4px 20px rgba(30, 91, 255, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 32px rgba(30, 91, 255, 0.45);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-primary);
+    background: transparent;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: var(--radius-btn);
+    border: 1.5px solid var(--color-primary);
+    transition: background 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+  }
+
+  .btn-secondary:hover {
+    background: var(--color-primary-light);
+    transform: scale(1.02);
+  }
+
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding-top: 4px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+  }
+
+  .badge-sep {
+    color: var(--color-border);
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  /* Phone mockup */
+  .hero-phone-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .phone-float {
+    animation: phoneFloat 6s ease-in-out infinite;
+    scale: 0.75;
+  }
+
+  @keyframes phoneFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .hero-screenshot {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: 48px;
+      text-align: center;
+    }
+
+    .hero-sub { max-width: 100%; }
+    .hero-ctas { justify-content: center; }
+    .hero-badges { justify-content: center; }
+    .hero-phone-wrap { order: -1; }
+  }
+
+  @media (max-width: 480px) {
+    .hero-section { padding: 56px 20px 72px; }
+    .hero-headline { letter-spacing: -0.5px; }
+    .phone-float .mockup-phone { scale: 0.85; }
+  }
+</style>

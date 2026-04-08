@@ -1,0 +1,358 @@
+---
+import { Clock, FileText, TrendingUp, Info, Sparkles } from 'lucide-astro';
+---
+
+<section id="mercado" class="section-market">
+  <div class="section-inner">
+
+    <div class="section-label" data-animate>
+      <span class="label-num">04</span>
+      <span class="label-text">Mercado Actual</span>
+    </div>
+
+    <div class="section-head" data-animate style="--delay:80ms">
+      <h2 class="section-title">
+        Un mercado con necesidad <span class="highlight">real</span> y hueco claro
+      </h2>
+      <p class="section-sub">
+        Doctolingo se dirige a estudiantes de Medicina en España con una propuesta diferencial: preparación continua, gamificación útil y experiencia de usuario diseñada para generar hábito.
+      </p>
+    </div>
+
+    <div class="market-grid" data-animate style="--delay:160ms">
+
+      <div class="market-main">
+        <div class="market-block">
+          <div class="mblock-icon mblock-icon--blue">
+            <Clock size={22} />
+          </div>
+          <div>
+            <h3 class="mblock-title">Público objetivo</h3>
+            <p class="mblock-text">
+              Estudiantes de Medicina en España, especialmente aquellos que buscan preparar contenidos tipo MIR de forma progresiva a lo largo de la carrera, sin depender únicamente de la fase intensiva final.
+            </p>
+          </div>
+        </div>
+
+        <div class="market-block">
+          <div class="mblock-icon mblock-icon--amber">
+            <FileText size={22} />
+          </div>
+          <div>
+            <h3 class="mblock-title">Comportamiento del usuario</h3>
+            <p class="mblock-text">
+              Es un público acostumbrado al uso intensivo del móvil, con alta predisposición a adoptar herramientas digitales de apoyo al estudio. El formato app encaja directamente con sus hábitos.
+            </p>
+          </div>
+        </div>
+
+        <div class="market-block">
+          <div class="mblock-icon mblock-icon--green">
+            <TrendingUp size={22} />
+          </div>
+          <div>
+            <h3 class="mblock-title">Oportunidad de mercado</h3>
+            <p class="mblock-text">
+              Existe mercado: academias, plataformas de test y apps ya operan en este espacio. Eso valida la necesidad. El hueco está en una propuesta más accesible, más constante en el uso y más trabajada en experiencia de usuario.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="market-fit">
+        <div class="fit-header">
+          <span class="fit-label">Encaje de mercado</span>
+        </div>
+
+        <div class="fit-row">
+          <span class="fit-item-label">Necesidad demostrada</span>
+          <div class="fit-bar-wrap">
+            <div class="fit-bar" style="--pct: 95%"></div>
+          </div>
+          <span class="fit-pct">Alta</span>
+        </div>
+
+        <div class="fit-row">
+          <span class="fit-item-label">Adopción digital</span>
+          <div class="fit-bar-wrap">
+            <div class="fit-bar" style="--pct: 90%"></div>
+          </div>
+          <span class="fit-pct">Alta</span>
+        </div>
+
+        <div class="fit-row">
+          <span class="fit-item-label">Oferta actual satisfactoria</span>
+          <div class="fit-bar-wrap">
+            <div class="fit-bar fit-bar--amber" style="--pct: 40%"></div>
+          </div>
+          <span class="fit-pct">Media</span>
+        </div>
+
+        <div class="fit-row">
+          <span class="fit-item-label">Propuesta diferencial</span>
+          <div class="fit-bar-wrap">
+            <div class="fit-bar" style="--pct: 85%"></div>
+          </div>
+          <span class="fit-pct">Alta</span>
+        </div>
+
+        <div class="fit-insight">
+          <Info size={14} color="var(--color-primary)" style="flex-shrink:0; margin-top:2px" />
+          El mercado existe y valida la necesidad. La oportunidad está en superar la oferta actual en experiencia de usuario y constancia de uso.
+        </div>
+      </div>
+
+    </div>
+
+    <div class="key-message" data-animate style="--delay:240ms">
+      <div class="km-icon" aria-hidden="true">
+        <Sparkles size={20} color="var(--color-warning)" />
+      </div>
+      <p class="km-text">
+        Doctolingo entra en un mercado existente, pero con una <strong>propuesta diferencial enfocada en estudio continuo</strong>, gamificación útil y una experiencia de usuario que facilita el hábito de preparación desde etapas tempranas.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .section-market {
+    background: var(--color-surface);
+    padding: 96px 24px;
+  }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+  }
+
+  .label-num {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    letter-spacing: 1px;
+  }
+
+  .label-text {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .section-head {
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 0;
+  }
+
+  .highlight { color: var(--color-primary); }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .market-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 32px;
+    align-items: start;
+  }
+
+  .market-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .market-block {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+  }
+
+  .mblock-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .mblock-icon--blue  { background: var(--color-primary-light); color: var(--color-primary); }
+  .mblock-icon--amber { background: var(--color-warning-light); color: var(--color-warning); }
+  .mblock-icon--green { background: var(--color-success-light); color: var(--color-success); }
+
+  .mblock-title {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0 0 6px;
+  }
+
+  .mblock-text {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .market-fit {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .fit-header {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .fit-label {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .fit-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .fit-item-label {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    width: 160px;
+    flex-shrink: 0;
+  }
+
+  .fit-bar-wrap {
+    flex: 1;
+    height: 6px;
+    background: var(--color-border);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .fit-bar {
+    height: 100%;
+    width: var(--pct);
+    background: var(--color-primary);
+    border-radius: 3px;
+  }
+
+  .fit-bar--amber { background: var(--color-warning); }
+
+  .fit-pct {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    width: 36px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .fit-insight {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: var(--color-primary-light);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--color-primary);
+    line-height: 1.5;
+    margin-top: 4px;
+  }
+
+  .key-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px 28px;
+  }
+
+  .km-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--color-warning-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .km-text {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .km-text strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  @media (max-width: 900px) {
+    .market-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    .section-market { padding: 72px 20px; }
+    .fit-item-label { width: 120px; font-size: 12px; }
+  }
+</style>

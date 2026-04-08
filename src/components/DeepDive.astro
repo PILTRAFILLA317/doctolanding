@@ -1,0 +1,1467 @@
+---
+import preguntasImg from "../assets/Images/Preguntas.png";
+import repasoImg from "../assets/Images/Repaso.png";
+import gamificacionImg from "../assets/Images/Gamificacion.png";
+import modulosImg from "../assets/Images/Modulos.png";
+import progresoImg from "../assets/Images/Progreso.png";
+import feedbackImg from "../assets/Images/Feedback.png";
+---
+
+<section id="deep-dive" class="deepdive-section">
+  <div class="deepdive-inner">
+    <!-- Section header -->
+    <div class="section-header" data-animate>
+      <span class="section-eyebrow">Funcionalidades en detalle</span>
+      <h2 class="section-title">
+        Cada pantalla, diseñada para que aprendas más con menos tiempo.
+      </h2>
+    </div>
+
+    <!-- ─── BLOQUE 1: Motor de preguntas ─── -->
+    <div class="dd-block" data-animate>
+      <div class="dd-copy">
+        <span class="dd-eyebrow">01 — Motor de preguntas</span>
+        <h3 class="dd-title">
+          Preguntas MIR reales. Feedback que te hace aprender, no solo
+          practicar.
+        </h3>
+        <p class="dd-body">
+          El corazón de Doctolingo es su motor de preguntas. Cada sesión arranca
+          con 10 preguntas del módulo activo. El progreso siempre es visible:
+          sabes en qué pregunta estás y cuánto queda.
+        </p>
+        <p class="dd-body">
+          Lo que diferencia el feedback de Doctolingo de un banco clásico:
+          corrección instantánea, mini-teoría contextual, y una sección de "¿Por
+          qué las otras no?" que desmonta cada distractor.
+        </p>
+        <ul class="dd-bullets">
+          <li>
+            <span class="check" aria-hidden="true">✓</span>10 preguntas por
+            sesión por defecto (configurable)
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Progreso visual en
+            barra superior
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Feedback inmediato
+            con color verde/rojo
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Mini-teoría
+            desplegable por pregunta
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Explicación de
+            distractores colapsable
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Marcado para repaso
+            posterior
+          </li>
+        </ul>
+      </div>
+      <div class="dd-phone-wrap">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img
+              src={preguntasImg.src}
+              alt="Pantalla de preguntas MIR"
+              class="dd-app-screenshot"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── BLOQUE 2: Repaso inteligente ─── -->
+    <div class="dd-block dd-block-reverse" data-animate>
+      <div class="dd-copy">
+        <span class="dd-eyebrow">02 — Repaso inteligente</span>
+        <h3 class="dd-title">
+          Tus errores, organizados. Tu repaso, sin duplicados.
+        </h3>
+        <p class="dd-body">
+          La <code>ReviewScreen</code> consolida automáticamente dos fuentes: preguntas
+          marcadas manualmente y errores registrados. El sistema elimina duplicados,
+          así no repasas dos veces la misma pregunta.
+        </p>
+        <p class="dd-body">
+          Puedes filtrar por especialidad, practicar todo el bloque o pregunta
+          individual, y eliminar las que ya dominas. El contador de pendientes
+          vive en la tab de navegación.
+        </p>
+        <ul class="dd-bullets">
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Fuentes consolidadas:
+            marcadas + errores, sin duplicados
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Filtro por
+            especialidad/módulo
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Practicar todo el
+            bloque o pregunta individual
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Eliminar preguntas ya
+            dominadas
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Estado vacío con
+            feedback positivo
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Contador de
+            pendientes en la barra de navegación
+          </li>
+        </ul>
+      </div>
+      <div class="dd-phone-wrap">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img
+              src={repasoImg.src}
+              alt="Pantalla de repaso inteligente"
+              class="dd-app-screenshot"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── BLOQUE 3: Gamificación ─── -->
+    <div class="dd-block" data-animate>
+      <div class="dd-copy">
+        <span class="dd-eyebrow">03 — Gamificación</span>
+        <h3 class="dd-title">
+          El hábito que necesitas para 14 meses de preparación.
+        </h3>
+        <p class="dd-body">
+          La mayor amenaza en la preparación MIR no es el temario: es el
+          abandono. Doctolingo toma prestados los mecanismos de retención que
+          hacen que millones abran Duolingo cada día.
+        </p>
+        <p class="dd-body">
+          <strong>Racha diaria:</strong> perderla duele. <strong>XP:</strong> cada
+          sesión suma puntos, el XP semanal se resetea cada lunes. <strong
+            >Logros:</strong
+          > feedback positivo en momentos clave. <strong
+            >Simulacro semanal:</strong
+          > condiciones MIR reales.
+        </p>
+        <ul class="dd-bullets">
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Racha diaria con
+            registro de días consecutivos
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>XP por sesión, más
+            por respuestas correctas
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>XP semanal con reset
+            cada lunes
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Grid de logros
+            desbloqueables
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Simulacro semanal con
+            condiciones MIR reales
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Notificaciones
+            diarias de recordatorio configurables
+          </li>
+        </ul>
+      </div>
+      <div class="dd-phone-wrap">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img
+              src={gamificacionImg.src}
+              alt="Pantalla de gamificación y logros"
+              class="dd-app-screenshot"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── BLOQUE 4: Módulos ─── -->
+    <div class="dd-block dd-block-reverse" data-animate>
+      <div class="dd-copy">
+        <span class="dd-eyebrow">04 — Módulos y contenido</span>
+        <h3 class="dd-title">
+          Todo el temario MIR, organizado por especialidad y rentabilidad.
+        </h3>
+        <p class="dd-body">
+          El contenido está estructurado en módulos por especialidad médica,
+          cada uno dividido en unidades temáticas con etiquetas de rentabilidad
+          que te dicen exactamente en qué concentrarte.
+        </p>
+        <p class="dd-body">
+          Las unidades se desbloquean progresivamente, creando una ruta de
+          aprendizaje estructurada. Sin temario infinito: siempre sabes por
+          dónde seguir.
+        </p>
+        <ul class="dd-bullets">
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Cardiología,
+            Neurología, Infecciosas, Digestivo, Respiratorio y más
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Unidades
+            desbloqueables progresivamente
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Etiquetas: Alta
+            rentabilidad / Trampa MIR / Conceptual
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Barra de progreso por
+            módulo
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Acceso directo a
+            continuar desde la pantalla principal
+          </li>
+        </ul>
+      </div>
+      <div class="dd-phone-wrap">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img
+              src={modulosImg.src}
+              alt="Pantalla de módulos y contenido"
+              class="dd-app-screenshot"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── BLOQUE 5: Analítica ─── -->
+    <div class="dd-block" data-animate>
+      <div class="dd-copy">
+        <span class="dd-eyebrow">05 — Progreso y analítica</span>
+        <h3 class="dd-title">Sabes exactamente cómo vas. Sin suposiciones.</h3>
+        <p class="dd-body">
+          Cuatro KPIs siempre visibles, un gráfico de tendencia de 7 días y el
+          top 5 de puntos débiles con acceso directo a practicar. En lugar de
+          decirte "tienes que mejorar", Doctolingo te dice exactamente dónde y
+          te lleva ahí con un tap.
+        </p>
+        <ul class="dd-bullets">
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Precisión total
+            histórica
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Gráfico de tendencia
+            de 7 días
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Top 5 puntos débiles
+            con acceso directo a practicar
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Racha actual y XP
+            semanal
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Lecciones completadas
+            en total
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Datos persistentes
+            sin conexión
+          </li>
+        </ul>
+      </div>
+      <div class="dd-phone-wrap">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img
+              src={progresoImg.src}
+              alt="Pantalla de progreso y analítica"
+              class="dd-app-screenshot"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── BLOQUE 6: Resumen de lección ─── -->
+    <div class="dd-block dd-block-reverse" data-animate>
+      <div class="dd-copy">
+        <span class="dd-eyebrow">06 — Feedback de sesión</span>
+        <h3 class="dd-title">
+          Cada sesión termina con un resumen que refuerza el logro.
+        </h3>
+        <p class="dd-body">
+          Al terminar, Doctolingo no te devuelve a la pantalla principal sin
+          más. La pantalla de resumen convierte el esfuerzo en recompensa
+          visible: precisión de la sesión vs tu media, XP ganado, racha
+          actualizada y los temas practicados.
+        </p>
+        <p class="dd-body">
+          Este momento de cierre es deliberado: convierte el esfuerzo en
+          recompensa visible, que es exactamente lo que hace que el usuario
+          quiera volver mañana.
+        </p>
+        <ul class="dd-bullets">
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Precisión de sesión
+            vs media histórica
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>XP ganado con
+            animación de suma
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Racha actualizada con
+            feedback visual
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Conteo de correctas e
+            incorrectas
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>Chips de temas
+            practicados
+          </li>
+          <li>
+            <span class="check" aria-hidden="true">✓</span>CTA a repaso rápido
+            de errores de la sesión
+          </li>
+        </ul>
+      </div>
+      <div class="dd-phone-wrap">
+        <div class="mockup-phone">
+          <div class="mockup-phone-display">
+            <img
+              src={feedbackImg.src}
+              alt="Pantalla de resumen de sesión"
+              class="dd-app-screenshot"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .deepdive-section {
+    background: var(--color-bg);
+    padding: var(--section-py) 24px;
+  }
+
+  .deepdive-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+  }
+
+  /* Section header */
+  .section-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .section-eyebrow {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 3.5vw, 40px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin: 0;
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+    max-width: 680px;
+  }
+
+  /* Block layout */
+  .dd-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .dd-block-reverse {
+    direction: rtl;
+  }
+
+  .dd-block-reverse > * {
+    direction: ltr;
+  }
+
+  /* Copy */
+  .dd-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dd-eyebrow {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--color-primary);
+  }
+
+  .dd-title {
+    font-family: var(--font-display);
+    font-size: clamp(22px, 2.5vw, 30px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin: 0;
+    letter-spacing: -0.5px;
+    line-height: 1.25;
+  }
+
+  .dd-body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .dd-body strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  .dd-body code {
+    font-family: "SF Mono", "Fira Code", monospace;
+    font-size: 13px;
+    background: var(--color-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: var(--color-primary);
+  }
+
+  .dd-bullets {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dd-bullets li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: var(--color-text-primary);
+    line-height: 1.45;
+  }
+
+  .check {
+    color: var(--color-success);
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ── Phone wrapper ── */
+  .dd-phone-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .dd-phone-wrap .mockup-phone {
+    zoom: 0.65;
+  }
+
+  .dd-app-screenshot {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* ── QuestionScreen styles ── */
+  .qs-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 2px;
+  }
+
+  .qs-label {
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+  }
+
+  .qs-progress {
+    flex: 1;
+    height: 5px;
+    background: var(--color-border);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .qs-progress-bar {
+    height: 100%;
+    background: var(--color-primary);
+    border-radius: 3px;
+    transition: width 0.3s ease;
+  }
+
+  .qs-close {
+    background: none;
+    border: none;
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    padding: 2px;
+    cursor: default;
+    line-height: 1;
+  }
+
+  .qs-question {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    line-height: 1.5;
+    padding: 8px 0 4px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .qs-options {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .qs-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 9px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: var(--color-text-primary);
+    background: var(--color-surface);
+  }
+
+  .qs-correct {
+    background: rgba(22, 163, 74, 0.07);
+    border-color: var(--color-success);
+    color: var(--color-success);
+    font-weight: 600;
+  }
+
+  .qs-wrong {
+    background: rgba(220, 38, 38, 0.05);
+    border-color: rgba(220, 38, 38, 0.3);
+    color: var(--color-error);
+  }
+
+  .qs-radio {
+    width: 13px;
+    height: 13px;
+    border: 1.5px solid var(--color-border);
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .qs-radio-correct {
+    border-color: var(--color-success);
+    background: rgba(22, 163, 74, 0.1);
+  }
+
+  .qs-radio-wrong {
+    border-color: rgba(220, 38, 38, 0.4);
+    background: rgba(220, 38, 38, 0.06);
+  }
+
+  .qs-correct-mark {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--color-success);
+  }
+
+  .qs-theory {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .qs-theory-header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .qs-theory-icon {
+    font-size: 12px;
+  }
+
+  .qs-theory-title {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+  }
+
+  .qs-theory-text {
+    font-family: var(--font-body);
+    font-size: 10px;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .qs-distractor {
+    background: none;
+    border: none;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--color-primary);
+    padding: 0;
+    cursor: default;
+    text-align: left;
+  }
+
+  .qs-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+  }
+
+  .qs-btn-mark {
+    background: none;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    padding: 6px 9px;
+    cursor: default;
+  }
+
+  .qs-btn-next {
+    background: var(--color-primary);
+    border: none;
+    border-radius: 7px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 700;
+    color: white;
+    padding: 6px 11px;
+    cursor: default;
+  }
+
+  /* ── ReviewScreen styles ── */
+  .rv-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .rv-back {
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .rv-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    flex: 1;
+  }
+
+  .rv-filter {
+    background: none;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    color: var(--color-text-secondary);
+    padding: 4px 8px;
+    cursor: default;
+  }
+
+  .rv-specialty {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-body);
+    font-size: 11px;
+  }
+
+  .rv-spec-label {
+    color: var(--color-text-secondary);
+  }
+
+  .rv-spec-value {
+    color: var(--color-primary);
+    font-weight: 600;
+  }
+
+  .rv-section-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+  }
+
+  .rv-errors-header {
+    margin-top: 8px;
+  }
+
+  .rv-count {
+    background: var(--color-warning-light);
+    color: var(--color-warning);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: var(--radius-pill);
+  }
+
+  .rv-count-err {
+    background: var(--color-error-light);
+    color: var(--color-error);
+  }
+
+  .rv-items {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .rv-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 9px;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: var(--color-text-primary);
+    background: var(--color-surface);
+  }
+
+  .rv-item-marked {
+    border-left: 3px solid var(--color-warning);
+  }
+
+  .rv-item-error {
+    border-left: 3px solid var(--color-error);
+  }
+
+  .rv-item-icon {
+    font-size: 11px;
+    flex-shrink: 0;
+  }
+
+  .rv-err-icon {
+    color: var(--color-error);
+    font-weight: 700;
+  }
+
+  .rv-more {
+    font-family: var(--font-body);
+    font-size: 10px;
+    color: var(--color-text-secondary);
+    padding: 2px 9px;
+    font-style: italic;
+  }
+
+  .rv-cta {
+    background: var(--color-primary);
+    border: none;
+    border-radius: 9px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+    padding: 10px;
+    cursor: default;
+    margin-top: auto;
+  }
+
+  /* ── ProfileScreen styles ── */
+  .pf-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .pf-username {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+  }
+
+  .pf-settings {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: default;
+    padding: 0;
+  }
+
+  .pf-stats-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .pf-stat-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--font-body);
+    font-size: 12px;
+  }
+
+  .pf-stat-icon {
+    font-size: 13px;
+  }
+
+  .pf-stat-label {
+    color: var(--color-text-secondary);
+    flex: 1;
+  }
+
+  .pf-stat-value {
+    font-weight: 700;
+    color: var(--color-text-primary);
+  }
+
+  .pf-countdown {
+    color: var(--color-primary);
+  }
+
+  .pf-week-header,
+  .pf-achievements-header {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--color-text-secondary);
+    margin-top: 2px;
+  }
+
+  .pf-week {
+    display: flex;
+    justify-content: space-between;
+    gap: 2px;
+  }
+
+  .pf-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .pf-day-name {
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+  }
+
+  .pf-day-dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+  }
+
+  .pf-done {
+    background: var(--color-primary);
+  }
+
+  .pf-empty {
+    background: var(--color-border);
+  }
+
+  .pf-day-xp {
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .pf-xp-empty {
+    color: var(--color-border);
+  }
+
+  .pf-achievements {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pf-achievement {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+
+  .pf-unlocked {
+    background: var(--color-primary-light);
+    border: 1px solid rgba(30, 91, 255, 0.2);
+  }
+
+  .pf-locked {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    filter: grayscale(1);
+    opacity: 0.5;
+  }
+
+  /* ── ModuleDetailScreen styles ── */
+  .md-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .md-back {
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .md-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    flex: 1;
+  }
+
+  .md-pct {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .md-progress-wrap {
+    height: 6px;
+    background: var(--color-border);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .md-progress-bar {
+    height: 100%;
+    background: var(--color-primary);
+    border-radius: 3px;
+  }
+
+  .md-units-header {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--color-text-secondary);
+  }
+
+  .md-units {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+  }
+
+  .md-unit {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 9px;
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+    background: var(--color-surface);
+  }
+
+  .md-unit-done {
+    background: var(--color-success-light);
+    border-color: rgba(22, 163, 74, 0.2);
+  }
+
+  .md-unit-active {
+    border-color: var(--color-primary);
+    background: var(--color-primary-light);
+  }
+
+  .md-unit-locked {
+    opacity: 0.55;
+  }
+
+  .md-unit-status {
+    font-size: 12px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .md-unit-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+  }
+
+  .md-unit-name {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .md-unit-name-locked {
+    color: var(--color-text-secondary);
+  }
+
+  .md-unit-tags {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .md-tag {
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 600;
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+
+  .md-tag-high {
+    background: rgba(30, 91, 255, 0.1);
+    color: var(--color-primary);
+  }
+
+  .md-tag-trap {
+    background: var(--color-warning-light);
+    color: var(--color-warning);
+  }
+
+  .md-tag-count,
+  .md-tag-locked {
+    font-family: var(--font-body);
+    font-size: 9px;
+    color: var(--color-text-secondary);
+  }
+
+  .md-cta {
+    background: var(--color-primary);
+    border: none;
+    border-radius: 9px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+    padding: 9px;
+    cursor: default;
+    margin-top: auto;
+  }
+
+  /* ── ProgressScreen styles ── */
+  .pg-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .pg-kpis {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+
+  .pg-kpi {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .pg-kpi-value {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--color-primary);
+    line-height: 1;
+  }
+
+  .pg-kpi-label {
+    font-family: var(--font-body);
+    font-size: 10px;
+    color: var(--color-text-secondary);
+  }
+
+  .pg-chart-header,
+  .pg-weak-header {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--color-text-secondary);
+    margin-top: 2px;
+  }
+
+  .pg-chart {
+    display: flex;
+    gap: 4px;
+    align-items: stretch;
+    height: 72px;
+  }
+
+  .pg-chart-y {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: var(--font-body);
+    font-size: 8px;
+    color: var(--color-text-secondary);
+    padding: 4px 0 18px;
+    flex-shrink: 0;
+  }
+
+  .pg-chart-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .pg-chart-svg {
+    flex: 1;
+    width: 100%;
+    display: block;
+  }
+
+  .pg-chart-days {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-body);
+    font-size: 8px;
+    color: var(--color-text-secondary);
+    padding: 0 2px;
+  }
+
+  .pg-weak-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .pg-weak-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 8px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    font-family: var(--font-body);
+    font-size: 10px;
+  }
+
+  .pg-weak-num {
+    color: var(--color-text-secondary);
+    flex-shrink: 0;
+  }
+
+  .pg-weak-name {
+    flex: 1;
+    color: var(--color-text-primary);
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pg-weak-pct {
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .pg-weak-bad {
+    color: var(--color-error);
+  }
+
+  .pg-weak-med {
+    color: var(--color-warning);
+  }
+
+  .pg-weak-arrow {
+    color: var(--color-primary);
+    flex-shrink: 0;
+  }
+
+  /* ── LessonSummaryScreen styles ── */
+  .ls-celebration {
+    text-align: center;
+    font-size: 32px;
+    line-height: 1;
+    padding-top: 4px;
+  }
+
+  .ls-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    text-align: center;
+  }
+
+  .ls-results {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .ls-result-row {
+    display: flex;
+    gap: 6px;
+  }
+
+  .ls-result-card {
+    flex: 1;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 9px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+  }
+
+  .ls-result-good {
+    background: var(--color-success-light);
+    border-color: rgba(22, 163, 74, 0.25);
+  }
+
+  .ls-result-xp {
+    background: var(--color-primary-light);
+    border-color: rgba(30, 91, 255, 0.2);
+  }
+
+  .ls-result-streak {
+    background: #fff7ed;
+    border-color: rgba(217, 119, 6, 0.2);
+  }
+
+  .ls-result-value {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1;
+  }
+
+  .ls-result-pct {
+    color: var(--color-success);
+  }
+
+  .ls-result-value-xp {
+    color: var(--color-primary);
+    font-size: 14px;
+  }
+
+  .ls-result-label {
+    font-family: var(--font-body);
+    font-size: 9px;
+    color: var(--color-text-secondary);
+  }
+
+  .ls-counts {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    padding: 2px 0;
+  }
+
+  .ls-correct {
+    color: var(--color-success);
+    font-weight: 600;
+  }
+
+  .ls-wrong {
+    color: var(--color-error);
+    font-weight: 600;
+  }
+
+  .ls-topics-header {
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--color-text-secondary);
+  }
+
+  .ls-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .ls-topic {
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    padding: 3px 8px;
+    border-radius: var(--radius-pill);
+  }
+
+  .ls-btn-review {
+    background: var(--color-primary);
+    border: none;
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+    padding: 9px;
+    cursor: default;
+    margin-top: auto;
+  }
+
+  .ls-btn-home {
+    background: none;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    padding: 8px;
+    cursor: default;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 1024px) {
+    .deepdive-inner {
+      gap: 96px;
+    }
+
+    .dd-block {
+      gap: 48px;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .deepdive-section {
+      padding: var(--section-py-sm) 20px;
+    }
+
+    .dd-block,
+    .dd-block.dd-block-reverse {
+      grid-template-columns: 1fr;
+      direction: ltr;
+    }
+
+    .dd-block > *,
+    .dd-block.dd-block-reverse > * {
+      direction: ltr;
+    }
+
+    .dd-phone-wrap {
+      display: none;
+    }
+
+    .deepdive-inner {
+      gap: 72px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .dd-title {
+      font-size: 22px;
+    }
+  }
+</style>

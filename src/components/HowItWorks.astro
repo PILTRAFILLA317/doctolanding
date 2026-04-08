@@ -1,0 +1,277 @@
+---
+import { SlidersHorizontal, Play, TrendingUp } from 'lucide-astro';
+
+const steps = [
+  {
+    number: '01',
+    label: 'Configura tu plan',
+    title: 'El onboarding que adapta la app a ti',
+    description: 'Un onboarding guiado en 3 pasos configura tu experiencia: tu objetivo de estudio, tu fecha MIR y los minutos diarios disponibles, y tu nivel actual (Básico / Medio / Avanzado). Con estos datos, Doctolingo configura un plan de estudio adaptado: qué módulos priorizar y qué ritmo es realista.',
+    Icon: SlidersHorizontal,
+  },
+  {
+    number: '02',
+    label: 'Practica cada día',
+    title: '15 minutos. 10 preguntas. Feedback inmediato.',
+    description: 'Un tap en "Lección de hoy" arranca una sesión de 10 preguntas del módulo activo. Cada pregunta tiene feedback inmediato, mini-teoría desplegable y explicación de distractores. Al terminar, el resumen muestra el XP ganado y la racha actualizada. Si hay pendientes en el repaso, el contador en la tab te lo recuerda.',
+    Icon: Play,
+  },
+  {
+    number: '03',
+    label: 'Ataca tus debilidades',
+    title: 'Datos que convierten el estudio en estrategia',
+    description: 'La tab de Progreso muestra la tendencia semanal de precisión y el top 5 de puntos débiles. Un tap en cualquier punto débil te lleva directo a practicar ese tema. El repaso inteligente consolida errores y marcadas para que la próxima sesión ataque exactamente lo que más necesitas.',
+    Icon: TrendingUp,
+  },
+];
+---
+
+<section id="how-it-works" class="hiw-section">
+  <div class="hiw-inner">
+    <div class="section-header" data-animate>
+      <h2 class="section-title">Un día con Doctolingo.</h2>
+      <p class="section-sub">15 minutos que cambian tu preparación.</p>
+    </div>
+
+    <div class="hiw-steps">
+      {steps.map((step, i) => (
+        <div class="hiw-step" data-animate style={`--delay: ${i * 120}ms`}>
+
+          <!-- Number badge -->
+          <div class="step-badge">{step.number}</div>
+
+          <!-- Icon circle -->
+          <div class="step-icon-wrap">
+            {(() => { const Icon = step.Icon; return <Icon size={26} color="white" />; })()}
+          </div>
+
+          <!-- Content -->
+          <div class="step-content">
+            <span class="step-label">{step.label}</span>
+            <h3 class="step-title">{step.title}</h3>
+            <p class="step-desc">{step.description}</p>
+          </div>
+
+          <!-- Mobile vertical line (all but last) -->
+          {i < steps.length - 1 && (
+            <div class="step-vline" aria-hidden="true" />
+          )}
+        </div>
+      ))}
+
+      <!-- Desktop horizontal connector (behind the circles) -->
+      <div class="connector-line" aria-hidden="true" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hiw-section {
+    background: var(--color-primary-light);
+    padding: var(--section-py) 24px;
+  }
+
+  .hiw-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  .section-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin: 0;
+    letter-spacing: -0.8px;
+  }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  /* ── Steps grid ── */
+  .hiw-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    position: relative;
+  }
+
+  /*
+   * Connector line: sits at the center of the icon circles.
+   * Layout per step (top-down):
+   *   - step-badge: 32px height
+   *   - gap: 16px
+   *   - step-icon-wrap: 76px (center at +38px)
+   * Total to circle center: 32 + 16 + 38 = 86px
+   */
+  .connector-line {
+    position: absolute;
+    top: 86px;
+    /* Center of col-1 to center of col-3:
+       With 3 equal cols and gap 40px, each col-center is at 1/6, 3/6, 5/6 of the total.
+       We use left/right = 1/6 ≈ 16.67% */
+    left: calc(100% / 6);
+    right: calc(100% / 6);
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      rgba(30, 91, 255, 0.25) 0%,
+      var(--color-primary) 30%,
+      var(--color-primary) 70%,
+      rgba(30, 91, 255, 0.25) 100%
+    );
+    z-index: 0;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  /* ── Individual step ── */
+  .hiw-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0;
+  }
+
+  /* ── Number badge ── */
+  .step-badge {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--color-primary);
+    background: white;
+    border: 1.5px solid rgba(30, 91, 255, 0.25);
+    padding: 5px 16px;
+    border-radius: var(--radius-pill);
+    height: 32px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 1px 4px rgba(30, 91, 255, 0.1);
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ── Icon circle ── */
+  .step-icon-wrap {
+    width: 76px;
+    height: 76px;
+    background: var(--color-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(30, 91, 255, 0.28);
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 28px;
+  }
+
+  /* ── Text content ── */
+  .step-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 300px;
+  }
+
+  .step-label {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .step-title {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .step-desc {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  /* ── Mobile vertical line (hidden on desktop) ── */
+  .step-vline {
+    display: none;
+  }
+
+  /* ── Mobile: vertical timeline ── */
+  @media (max-width: 767px) {
+    .hiw-section { padding: var(--section-py-sm) 20px; }
+
+    .hiw-steps {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .connector-line { display: none; }
+
+    .hiw-step {
+      flex-direction: row;
+      text-align: left;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 0 0 40px 0;
+    }
+
+    /* Left column: badge + circle + vline */
+    .hiw-step > .step-badge {
+      display: none; /* hide pill badge on mobile, use number inside circle instead */
+    }
+
+    .step-icon-wrap {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      margin-bottom: 0;
+    }
+
+    .step-content {
+      max-width: 100%;
+      padding-top: 6px;
+    }
+
+    /* Vertical connecting line below icon */
+    .step-vline {
+      display: block;
+      position: absolute;
+      left: 28px; /* center of 56px icon */
+      top: 56px; /* bottom of icon */
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg, var(--color-primary) 0%, rgba(30,91,255,0.15) 100%);
+      transform: translateX(-50%);
+    }
+  }
+</style>

@@ -1,0 +1,260 @@
+---
+import { Instagram, Music2, Smartphone, Play } from 'lucide-astro';
+---
+
+<footer class="footer">
+  <div class="footer-inner">
+    <!-- Top row -->
+    <div class="footer-top">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="/" class="footer-logo" aria-label="Doctolingo — inicio">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="16" fill="rgba(30,91,255,0.15)"/>
+            <text x="16" y="22" text-anchor="middle" fill="#6B9FFF" font-size="16" font-weight="800" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">D</text>
+          </svg>
+          <span class="footer-logo-text">Doctolingo</span>
+        </a>
+        <p class="footer-tagline">Preparación MIR con método, constancia y tecnología.</p>
+
+        <!-- Social icons -->
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <Instagram size={20} />
+          </a>
+          <a href="#" aria-label="TikTok" class="social-link">
+            <Music2 size={20} />
+          </a>
+        </div>
+      </div>
+
+      <!-- Links & Store badges -->
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h3 class="footer-col-title">Legal</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="#" class="footer-link">Privacidad</a></li>
+            <li><a href="#" class="footer-link">Términos de uso</a></li>
+            <li><a href="#" class="footer-link">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Descarga</h3>
+          <div class="store-badges">
+            <!-- App Store -->
+            <a href="#" class="store-badge" aria-label="Descargar en App Store">
+              <Smartphone size={20} />
+              <div class="store-badge-text">
+                <span class="store-badge-sub">Disponible en</span>
+                <span class="store-badge-name">App Store</span>
+              </div>
+            </a>
+
+            <!-- Google Play -->
+            <a href="#" class="store-badge" aria-label="Descargar en Google Play">
+              <Play size={20} />
+              <div class="store-badge-text">
+                <span class="store-badge-sub">Disponible en</span>
+                <span class="store-badge-name">Google Play</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom row -->
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Doctolingo — SareLogic. Presentación Área 1.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--color-text-primary);
+    color: #94A3B8;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .footer-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 64px 24px 32px;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 48px;
+    margin-bottom: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .footer-logo-text {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+    letter-spacing: -0.3px;
+  }
+
+  .footer-tagline {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.5;
+    color: #94A3B8;
+    margin: 0;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 12px;
+  }
+
+  .social-link {
+    color: #94A3B8;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-radius: 8px;
+    transition: color 0.2s ease, background 0.2s ease;
+    text-decoration: none;
+  }
+
+  .social-link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .footer-links-group {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 48px;
+  }
+
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-col-title {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #64748B;
+    margin: 0;
+  }
+
+  .footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-link {
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: #94A3B8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .footer-link:hover { color: #fff; }
+
+  .store-badges {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .store-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #fff;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .store-badge:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .store-badge-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .store-badge-sub {
+    font-family: var(--font-body);
+    font-size: 10px;
+    color: #94A3B8;
+    line-height: 1;
+  }
+
+  .store-badge-name {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .footer-bottom {
+    text-align: center;
+  }
+
+  .footer-copy {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: #64748B;
+    margin: 0;
+  }
+
+  @media (max-width: 900px) {
+    .footer-top {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .footer-links-group {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .footer-inner { padding: 48px 20px 24px; }
+    .footer-links-group {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+</style>

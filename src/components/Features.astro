@@ -1,0 +1,163 @@
+---
+import { RotateCcw, Flame, Zap, BarChart3, BookOpen, Lightbulb } from 'lucide-astro';
+
+const features = [
+  {
+    title: 'Repaso inteligente',
+    description: 'Consolida errores y preguntas marcadas en una cola inteligente. Nunca pierdas lo que aprendiste.',
+    Icon: RotateCcw,
+  },
+  {
+    title: 'Racha diaria',
+    description: 'El mismo mecanismo que hace que no abandones Duolingo. Una racha que no quieres romper.',
+    Icon: Flame,
+  },
+  {
+    title: 'XP y niveles',
+    description: 'Cada sesión suma puntos. Cada punto, motivación para la siguiente. El progreso se ve.',
+    Icon: Zap,
+  },
+  {
+    title: 'Analítica de precisión',
+    description: 'Gráfico semanal de tendencia, top 5 puntos débiles y KPIs globales. Sabes exactamente cómo vas.',
+    Icon: BarChart3,
+  },
+  {
+    title: 'Módulos por especialidad',
+    description: 'Cardiología, Neurología, Infecciosas y más. Organizados por unidades con etiquetas de rentabilidad MIR.',
+    Icon: BookOpen,
+  },
+  {
+    title: 'Feedback con mini-teoría',
+    description: 'Cada respuesta lleva explicación inmediata y el razonamiento de por qué las otras opciones son incorrectas.',
+    Icon: Lightbulb,
+  },
+];
+---
+
+<section id="features" class="features-section">
+  <div class="features-inner">
+    <div class="section-header  mt-20" data-animate>
+      <h2 class="section-title">Todo lo que necesitas. Nada que sobre.</h2>
+      <p class="section-sub">El complemento diario que potencia cualquier método de preparación.</p>
+    </div>
+
+    <div class="features-grid">
+      {features.map((feature, i) => (
+        <article
+          class="feature-card"
+          data-animate
+          style={`--delay: ${i * 80}ms`}
+        >
+          <div class="feature-icon" aria-hidden="true">
+            {(() => { const Icon = feature.Icon; return <Icon size={22} />; })()}
+          </div>
+          <h3 class="feature-title">{feature.title}</h3>
+          <p class="feature-desc">{feature.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .features-section {
+    background: var(--color-surface);
+    padding: var(--section-py) 24px;
+  }
+
+  .features-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  .section-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin: 0;
+    letter-spacing: -0.8px;
+  }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: var(--color-text-secondary);
+    margin: 0;
+    max-width: 480px;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .feature-card {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    cursor: default;
+  }
+
+  .feature-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 8px 32px rgba(30, 91, 255, 0.1);
+    transform: translateY(-4px);
+    background: var(--color-surface);
+  }
+
+  .feature-icon {
+    width: 48px;
+    height: 48px;
+    background: var(--color-primary-light);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--color-primary);
+  }
+
+  .feature-title {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0;
+  }
+
+  .feature-desc {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  @media (max-width: 1024px) {
+    .features-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .features-section { padding: var(--section-py-sm) 20px; }
+    .features-grid { grid-template-columns: 1fr; }
+  }
+</style>

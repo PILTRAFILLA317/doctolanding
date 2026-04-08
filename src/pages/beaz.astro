@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import NavbarBeaz from '../components/NavbarBeaz.astro';
+import SectionTeam from '../components/SectionTeam.astro';
+import SectionInnovation from '../components/SectionInnovation.astro';
+import SectionBusiness from '../components/SectionBusiness.astro';
+import SectionMarket from '../components/SectionMarket.astro';
+import SectionBudget from '../components/SectionBudget.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Doctolingo — Presentación Área 1"
+  description="Presentación de Doctolingo para el Área 1. Equipo promotor, grado de innovación, modelo de negocio, mercado y gastos solicitados."
+>
+  <header>
+    <NavbarBeaz />
+  </header>
+  <main>
+    <SectionTeam />
+    <SectionInnovation />
+    <SectionBusiness />
+    <SectionMarket />
+    <SectionBudget />
+  </main>
+  <Footer />
+</Layout>

@@ -1,0 +1,533 @@
+---
+import { Star, CheckCircle } from 'lucide-astro';
+---
+
+<section id="ayuda" class="section-budget">
+  <div class="section-inner">
+
+    <div class="section-label" data-animate>
+      <span class="label-num">05</span>
+      <span class="label-text">Gastos Solicitados para la Ayuda</span>
+    </div>
+
+    <div class="section-head" data-animate style="--delay:80ms">
+      <h2 class="section-title">
+        Profesionalizar una base <span class="highlight">ya iniciada</span>
+      </h2>
+      <p class="section-sub">
+        El proyecto ya tiene trabajo real detrás. La ayuda se solicita para convertir una base iniciada con recursos propios en un producto profesional y escalable.
+      </p>
+    </div>
+
+    <!-- Own investment note -->
+    <div class="own-investment" data-animate style="--delay:130ms">
+      <div class="oi-icon" aria-hidden="true">
+        <Star size={18} fill="var(--color-primary)" color="var(--color-primary)" />
+      </div>
+      <div class="oi-content">
+        <span class="oi-title">Inversión previa con recursos propios</span>
+        <div class="oi-items">
+          <span class="oi-chip">
+            <CheckCircle size={12} />
+            MVP desarrollado en ratos libres
+          </span>
+          <span class="oi-chip">
+            <CheckCircle size={12} />
+            Demo preparada
+          </span>
+          <span class="oi-chip">
+            <CheckCircle size={12} />
+            Presentación web elaborada
+          </span>
+          <span class="oi-chip">
+            <CheckCircle size={12} />
+            Dominio de Doctolingo adquirido
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Budget table -->
+    <div class="budget-table" data-animate style="--delay:180ms">
+
+      <!-- Row 1 -->
+      <div class="brow">
+        <div class="brow-header">
+          <div class="brow-num">01</div>
+          <div class="brow-concept">
+            <h3 class="brow-title">Estudios de viabilidad, mercado, marketing e informes técnicos</h3>
+            <p class="brow-desc">Refuerzo de la validación estratégica del proyecto: viabilidad, posicionamiento, modelo de negocio y salida al mercado.</p>
+          </div>
+          <div class="brow-amount">
+            <span class="amount-value">12.750 €</span>
+            <span class="amount-note">sin IVA</span>
+          </div>
+        </div>
+        <div class="brow-providers">
+          <div class="provider-row">
+            <span class="provider-name">NEXIO ADVISORY SL</span>
+            <span class="provider-amount">12.750 €</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="brow brow--main">
+        <div class="brow-header">
+          <div class="brow-num brow-num--featured">02</div>
+          <div class="brow-concept">
+            <h3 class="brow-title">Desarrollo del concepto, características y funcionalidades del producto</h3>
+            <p class="brow-desc">
+              Partida principal del proyecto. El desarrollo software consolida el MVP y completa funcionalidades clave.
+              El diseño es parte central del diferencial: la UX, la motivación y la claridad visual no son accesorios — son el producto.
+            </p>
+          </div>
+          <div class="brow-amount">
+            <span class="amount-value amount-value--featured">45.000 €</span>
+            <span class="amount-note">sin IVA</span>
+          </div>
+        </div>
+        <div class="brow-providers">
+          <div class="provider-row">
+            <span class="provider-name">UNAI MARTIN MARANTE</span>
+            <span class="provider-concept">Servicios profesionales de desarrollo software</span>
+            <span class="provider-amount">30.000 €</span>
+          </div>
+          <div class="provider-row">
+            <span class="provider-name">Productora Majorera de Animación e Ilustración S.L.</span>
+            <span class="provider-concept">Servicios profesionales de diseño Doctolingo</span>
+            <span class="provider-amount">15.000 €</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="brow">
+        <div class="brow-header">
+          <div class="brow-num">03</div>
+          <div class="brow-concept">
+            <h3 class="brow-title">Protección de la propiedad intelectual o industrial, registros y certificaciones</h3>
+            <p class="brow-desc">Protección de la marca y los activos intangibles desde etapas tempranas, aportando solidez jurídica y reduciendo riesgos futuros.</p>
+          </div>
+          <div class="brow-amount">
+            <span class="amount-value">4.940 €</span>
+            <span class="amount-note">sin IVA</span>
+          </div>
+        </div>
+        <div class="brow-providers">
+          <div class="provider-row">
+            <span class="provider-name">EUROSIGNO PATENTES Y MARCAS SL</span>
+            <span class="provider-amount">4.940 €</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="brow">
+        <div class="brow-header">
+          <div class="brow-num">04</div>
+          <div class="brow-concept">
+            <h3 class="brow-title">Viajes y asistencia a ferias para el desarrollo del proyecto</h3>
+            <p class="brow-desc">Asistencia a MWC / 4YFN 2026 y 2027. Una acción de impulso comercial y estratégico para visibilidad, networking y validación externa.</p>
+          </div>
+          <div class="brow-amount">
+            <span class="amount-value">2.370 €</span>
+            <span class="amount-note">sin IVA</span>
+          </div>
+        </div>
+        <div class="brow-providers">
+          <div class="provider-row">
+            <span class="provider-name">Monroecliff Spain S.L.</span>
+            <span class="provider-concept">Alojamiento en Barcelona</span>
+            <span class="provider-amount">1.100 €</span>
+          </div>
+          <div class="provider-row">
+            <span class="provider-name">Vueling Airlines SA</span>
+            <span class="provider-concept">Vuelos Bilbao–Barcelona (ida y vuelta)</span>
+            <span class="provider-amount">420 €</span>
+          </div>
+          <div class="provider-row">
+            <span class="provider-name">ASEBIO</span>
+            <span class="provider-concept">Acreditación</span>
+            <span class="provider-amount">850 €</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Total -->
+    <div class="budget-total" data-animate style="--delay:260ms">
+      <div class="total-breakdown">
+        <div class="total-line">
+          <span>01 — Estudios e informes</span>
+          <span>12.750 €</span>
+        </div>
+        <div class="total-line">
+          <span>02 — Desarrollo y diseño</span>
+          <span>45.000 €</span>
+        </div>
+        <div class="total-line">
+          <span>03 — Propiedad intelectual</span>
+          <span>4.940 €</span>
+        </div>
+        <div class="total-line">
+          <span>04 — Viajes y ferias</span>
+          <span>2.370 €</span>
+        </div>
+      </div>
+      <div class="total-result">
+        <span class="total-label">Total solicitado (sin IVA)</span>
+        <span class="total-value">65.060 €</span>
+      </div>
+    </div>
+
+    <!-- Key message -->
+    <div class="key-message" data-animate style="--delay:320ms">
+      <div class="km-icon" aria-hidden="true">
+        <Star size={20} fill="var(--color-primary)" color="var(--color-primary)" />
+      </div>
+      <p class="km-text">
+        La ayuda se solicita para <strong>profesionalizar, acelerar y dar solidez</strong> al proyecto sobre una base real ya iniciada con recursos propios — no para arrancar desde cero.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .section-budget {
+    background: var(--color-bg);
+    padding: 96px 24px;
+  }
+
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+  }
+
+  .label-num {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    letter-spacing: 1px;
+  }
+
+  .label-text {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .section-head {
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 0;
+  }
+
+  .highlight { color: var(--color-primary); }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .own-investment {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--color-primary-light);
+    border: 1px solid rgba(30, 91, 255, 0.2);
+    border-radius: var(--radius-card);
+    padding: 18px 22px;
+  }
+
+  .oi-icon {
+    width: 34px;
+    height: 34px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .oi-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .oi-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .oi-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .oi-chip {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-primary);
+    background: white;
+    border: 1px solid rgba(30, 91, 255, 0.2);
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .budget-table {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .brow {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+  }
+
+  .brow--main {
+    border-color: rgba(30, 91, 255, 0.25);
+    box-shadow: 0 4px 20px rgba(30, 91, 255, 0.08);
+  }
+
+  .brow-header {
+    display: grid;
+    grid-template-columns: 52px 1fr auto;
+    gap: 16px;
+    align-items: start;
+    padding: 20px 24px;
+  }
+
+  .brow-num {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--color-border);
+    line-height: 1;
+    padding-top: 4px;
+  }
+
+  .brow-num--featured { color: var(--color-primary); }
+
+  .brow-title {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0 0 6px;
+    line-height: 1.4;
+  }
+
+  .brow-desc {
+    font-family: var(--font-body);
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .brow-amount {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .amount-value {
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+  }
+
+  .amount-value--featured {
+    color: var(--color-primary);
+    font-size: 26px;
+  }
+
+  .amount-note {
+    font-family: var(--font-body);
+    font-size: 11px;
+    color: var(--color-text-secondary);
+  }
+
+  .brow-providers {
+    border-top: 1px solid var(--color-border);
+    padding: 0 24px;
+  }
+
+  .provider-row {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-border);
+    flex-wrap: wrap;
+  }
+
+  .provider-row:last-child { border-bottom: none; }
+
+  .provider-name {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    flex-shrink: 0;
+  }
+
+  .provider-concept {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    flex: 1;
+  }
+
+  .provider-amount {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+    margin-left: auto;
+  }
+
+  .budget-total {
+    background: var(--color-text-primary);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+  }
+
+  .total-breakdown {
+    padding: 20px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .total-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .total-result {
+    padding: 20px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .total-label {
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .total-value {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: -1px;
+  }
+
+  .key-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px 28px;
+  }
+
+  .km-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--color-primary-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .km-text {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .km-text strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  @media (max-width: 700px) {
+    .brow-header {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .brow-num { font-size: 14px; padding-top: 0; }
+    .brow-amount { align-items: flex-start; }
+    .section-budget { padding: 72px 20px; }
+    .total-value { font-size: 28px; }
+    .budget-total .total-result { flex-direction: column; align-items: flex-start; gap: 4px; }
+  }
+</style>

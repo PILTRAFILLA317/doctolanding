@@ -1,0 +1,377 @@
+---
+import { UserRound, Code2, Gamepad2, LayoutDashboard, Star } from 'lucide-astro';
+---
+
+<section id="equipo" class="section-team">
+  <div class="dot-bg" aria-hidden="true"></div>
+  <div class="section-inner">
+
+    <div class="section-label" data-animate>
+      <span class="label-num">01</span>
+      <span class="label-text">Equipo Promotor</span>
+    </div>
+
+    <div class="section-head" data-animate style="--delay:80ms">
+      <h2 class="section-title">
+        Impulsado por <span class="highlight">SareLogic</span>
+      </h2>
+      <p class="section-sub">
+        Un equipo con capacidad técnica real, visión de producto y experiencia directamente aplicable al reto de construir Doctolingo.
+      </p>
+    </div>
+
+    <div class="team-grid" data-animate style="--delay:160ms">
+
+      <!-- Adrián — lead -->
+      <div class="team-card team-card--lead">
+        <div class="card-header">
+          <div class="avatar avatar--blue">
+            <UserRound size={36} color="white" />
+          </div>
+          <div class="card-identity">
+            <span class="card-role">Director de Proyecto</span>
+            <h3 class="card-name">Adrián Alonso García</h3>
+          </div>
+          <div class="card-lead-badge">Líder</div>
+        </div>
+
+        <p class="card-bio">
+          Más de 3 años de experiencia desarrollando software y videojuegos. Lidera el proyecto desde la concepción técnica hasta la estrategia de producto.
+        </p>
+
+        <div class="card-skills">
+          <div class="skill-item">
+            <div class="skill-icon skill-icon--code">
+              <Code2 size={16} />
+            </div>
+            <div class="skill-text">
+              <span class="skill-label">Desarrollo de software</span>
+              <span class="skill-detail">Capacidad de construir el producto de forma autónoma</span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon skill-icon--game">
+              <Gamepad2 size={16} />
+            </div>
+            <div class="skill-text">
+              <span class="skill-label">Diseño de videojuegos</span>
+              <span class="skill-detail">Experiencia en gamificación, progresión y engagement aplicados a edtech</span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon skill-icon--ux">
+              <LayoutDashboard size={16} />
+            </div>
+            <div class="skill-text">
+              <span class="skill-label">UX orientada a hábito</span>
+              <span class="skill-detail">Diseño de apps que generan recurrencia y motivación sostenida</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-insight">
+          La experiencia en videojuegos no es un detalle anecdótico: es la base del diferencial de Doctolingo como producto edtech.
+        </div>
+      </div>
+
+      <!-- Julen -->
+      <div class="team-card">
+        <div class="card-header">
+          <div class="avatar avatar--slate">
+            <UserRound size={36} color="white" />
+          </div>
+          <div class="card-identity">
+            <span class="card-role">Co-fundador</span>
+            <h3 class="card-name">Julen Alonso Hornes</h3>
+          </div>
+        </div>
+        <p class="card-bio">
+          Co-fundador de SareLogic. Contribuye a la visión estratégica del proyecto y al desarrollo de la propuesta empresarial.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="key-message" data-animate style="--delay:240ms">
+      <div class="km-icon" aria-hidden="true">
+        <Star size={20} fill="var(--color-primary)" color="var(--color-primary)" />
+      </div>
+      <p class="km-text">
+        El equipo promotor combina <strong>capacidad técnica real</strong>, visión de producto y experiencia en diseño de experiencias digitales. SareLogic no solo puede imaginar Doctolingo — puede construirlo.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .section-team {
+    position: relative;
+    background: var(--color-bg);
+    padding: 96px 24px;
+    overflow: hidden;
+  }
+
+  .dot-bg {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, #1E5BFF12 1px, transparent 1px);
+    background-size: 28px 28px;
+    pointer-events: none;
+  }
+
+  .section-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+  }
+
+  .label-num {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    letter-spacing: 1px;
+  }
+
+  .label-text {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .section-head {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 680px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 0;
+  }
+
+  .highlight { color: var(--color-primary); }
+
+  .section-sub {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .team-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .team-card--lead {
+    border-color: rgba(30, 91, 255, 0.25);
+    box-shadow: 0 0 0 4px rgba(30, 91, 255, 0.05), 0 8px 32px rgba(0,0,0,0.06);
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .avatar--blue { background: var(--color-primary); }
+  .avatar--slate { background: #475569; }
+
+  .card-identity {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+  }
+
+  .card-role {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-text-secondary);
+  }
+
+  .card-name {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0;
+  }
+
+  .card-lead-badge {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: var(--color-primary-light);
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+  }
+
+  .card-bio {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .card-skills {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-top: 1px solid var(--color-border);
+    padding-top: 20px;
+  }
+
+  .skill-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .skill-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .skill-icon--code { background: var(--color-primary-light); color: var(--color-primary); }
+  .skill-icon--game { background: #FEF3C7; color: #D97706; }
+  .skill-icon--ux   { background: #DCFCE7; color: #16A34A; }
+
+  .skill-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .skill-label {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+  }
+
+  .skill-detail {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+  }
+
+  .card-insight {
+    background: var(--color-primary-light);
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0 8px 8px 0;
+    padding: 14px 16px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-primary);
+    line-height: 1.55;
+  }
+
+  .key-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 24px 28px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+
+  .km-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--color-primary-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .km-text {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin: 0;
+  }
+
+  .km-text strong {
+    color: var(--color-text-primary);
+    font-weight: 600;
+  }
+
+  @media (max-width: 860px) {
+    .team-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    .section-team { padding: 72px 20px; }
+    .team-card { padding: 24px; }
+  }
+</style>
